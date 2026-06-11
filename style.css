@@ -1,0 +1,127 @@
+.header{
+    display: flex;
+}
+.header>div>img{
+    height: 100px;
+}
+.cars{
+    position: absolute;
+    top: 50px;
+    left: 800px;
+}
+.cars>h4{
+    display: inline;
+}
+.changan{
+    margin-left: 1200px;
+}
+.prices{
+    justify-self: center;
+    animation: tada;
+    animation-duration: 1s;
+    animation-delay: 1.5s;
+}
+.prices>h2{
+    text-align: center;
+}
+.ext{
+    text-align: center;
+    animation: swing;
+    animation-duration: 1s;
+    animation-delay: 1.7s;
+}
+.center{
+    justify-self: center;
+}
+.wrap{
+    display: flex;
+    margin-left: 500px;
+}
+.wrap>.space{
+    margin-left: 20px;
+}
+.futuristic{
+    justify-self: center;
+}
+.reverse{
+    display: flex;
+    margin-left: 580px;
+}
+.reverse>.nospace{
+    margin-right: 20px;   
+}
+.reverse>.nospaces{
+    margin-left: 70px;
+}
+.interior{
+    text-align: center;
+}
+.center{
+    text-align: center;
+}
+.footer{
+    text-align: center;
+}
+@media (min-width: 600px){   
+.header{
+    display: flex;
+    flex-wrap: wrap;
+}
+.header>div>img{
+    height: 100px;
+}
+
+.cars>h4{
+    display: inline;
+}
+.changan{
+    margin-left: 1200px;
+}
+.prices{
+    justify-self: center;
+    animation: tada;
+    animation-duration: 1s;
+    animation-delay: 1.5s;
+}
+.prices>h2{
+    text-align: center;
+}
+.ext{
+    text-align: center;
+    animation: swing;
+    animation-duration: 1s;
+    animation-delay: 1.7s;
+}
+.center{
+    justify-self: center;
+}
+.wrap{
+    display: flex;
+    margin-left: 500px;
+}
+.wrap>.space{
+    margin-left: 20px;
+}
+.futuristic{
+    justify-self: center;
+}
+.reverse{
+    display: flex;
+    margin-left: 580px;
+}
+.reverse>.nospace{
+    margin-right: 20px;   
+}
+.reverse>.nospaces{
+    margin-left: 70px;
+}
+.interior{
+    text-align: center;
+}
+.center{
+    text-align: center;
+}
+.footer{
+    text-align: center;
+}
+}
